@@ -1,0 +1,10 @@
+{
+  "description": "Prompt compiler and preset engine for Sabri Studios",
+  "license": "MIT",
+  "main": "src/compiler.js",
+  "name": "@sabri-studios/core",
+  "scripts": {
+    "test": "node test/compiler.test.js && node test/elements.test.js && node test/production.test.js"
+  },
+  "version": "0.1.0"
+}

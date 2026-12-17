@@ -1,0 +1,26 @@
+*{box-sizing:border-box}
+body{margin:0;background:#0a0a0f;color:#eee;font-family:system-ui,"Segoe UI",Tahoma,sans-serif}
+header{padding:28px 20px 8px;text-align:center}
+header h1{margin:0;font-size:34px;letter-spacing:.5px}
+header h1 span{color:#e10600}
+header p{color:#aaa}
+main{max-width:980px;margin:0 auto;padding:16px;display:grid;gap:16px}
+.panel{background:#14141d;border:1px solid #262633;border-radius:14px;padding:18px}
+.panel h2{margin:0 0 12px;font-size:18px;color:#fff}
+.panel h3{color:#bbb;font-size:14px}
+label{display:block;margin:8px 0;color:#ccc;font-size:14px}
+input,select,textarea{width:100%;margin-top:4px;background:#0d0d14;color:#eee;border:1px solid #333344;border-radius:8px;padding:9px;font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px}
+.hint{color:#888;font-size:13px}
+#providers{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+.provider{border:1px solid #333344;border-radius:10px;padding:10px;cursor:pointer;background:#0d0d14}
+.provider.selected{border-color:#e10600;box-shadow:0 0 0 1px #e10600}
+.provider b{display:block}
+.badge{display:inline-block;font-size:11px;padding:2px 8px;border-radius:99px;margin-top:4px;background:#223;color:#9fd}
+.badge.free{background:#12351f;color:#7fdc9a}.badge.byok{background:#3a2a10;color:#f2c66d}.badge.local{background:#1c2a44;color:#8fc1ff}
+button{background:#e10600;color:#fff;border:0;border-radius:9px;padding:11px 18px;font-size:15px;cursor:pointer;margin-inline-end:8px}
+button:hover{filter:brightness(1.15)}
+button:disabled{opacity:.55;cursor:wait}
+.generated{display:block;max-width:100%;max-height:70vh;margin:14px auto;border-radius:12px;border:1px solid #333344}
+.download{display:inline-block;margin-top:4px;color:#7fdc9a;text-decoration:none;font-size:15px}
+footer{text-align:center;color:#777;padding:20px;font-size:13px}

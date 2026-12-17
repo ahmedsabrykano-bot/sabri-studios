@@ -1,0 +1,122 @@
+[
+  {
+    "id": "anamorphic-40",
+    "name_en": "Anamorphic 40mm",
+    "name_ar": "أنامورفيك 40",
+    "prompt": "anamorphic lens, oval bokeh, horizontal lens flares, widescreen cinema feel"
+  },
+  {
+    "id": "spherical-35",
+    "name_en": "Spherical 35mm",
+    "name_ar": "35مم",
+    "prompt": "35mm lens, natural perspective, mild depth"
+  },
+  {
+    "id": "wide-16",
+    "name_en": "Ultra Wide 16mm",
+    "name_ar": "واسعة 16",
+    "prompt": "16mm ultra-wide lens, exaggerated space and distortion at edges"
+  },
+  {
+    "id": "wide-24",
+    "name_en": "Wide 24mm",
+    "name_ar": "واسعة 24",
+    "prompt": "24mm wide lens, immersive environment"
+  },
+  {
+    "id": "portrait-85",
+    "name_en": "Portrait 85mm",
+    "name_ar": "بورتريه 85",
+    "prompt": "85mm portrait lens, creamy background blur, flattering face"
+  },
+  {
+    "id": "tele-135",
+    "name_en": "Telephoto 135mm",
+    "name_ar": "تيلي 135",
+    "prompt": "135mm telephoto compression, layered background"
+  },
+  {
+    "id": "tele-200",
+    "name_en": "Telephoto 200mm",
+    "name_ar": "تيلي 200",
+    "prompt": "200mm extreme compression, subject isolated from world"
+  },
+  {
+    "id": "macro-100",
+    "name_en": "Macro 100mm",
+    "name_ar": "ماكرو",
+    "prompt": "macro lens, extreme detail of textures and eyes"
+  },
+  {
+    "id": "fisheye",
+    "name_en": "Fisheye",
+    "name_ar": "عين سمكة",
+    "prompt": "fisheye lens, spherical distortion, skate-video energy"
+  },
+  {
+    "id": "tilt-shift",
+    "name_en": "Tilt-Shift Miniature",
+    "name_ar": "مصغر",
+    "prompt": "tilt-shift miniature effect, world looks like a tiny model"
+  },
+  {
+    "id": "vintage-58",
+    "name_en": "Vintage Helios 58mm",
+    "name_ar": "عدسة قديمة",
+    "prompt": "vintage lens, swirly bokeh, soft glow, nostalgic"
+  },
+  {
+    "id": "soft-diffusion",
+    "name_en": "Soft Diffusion",
+    "name_ar": "نعومة حالمة",
+    "prompt": "diffusion filter, blooming highlights, dreamy softness"
+  },
+  {
+    "id": "sharp-digital",
+    "name_en": "Sharp Digital",
+    "name_ar": "حدة رقمية",
+    "prompt": "ultra sharp digital clarity, crisp micro-detail"
+  },
+  {
+    "id": "grain-16mm",
+    "name_en": "16mm Film Grain",
+    "name_ar": "حبيبات 16مم",
+    "prompt": "16mm film grain, raw indie texture"
+  },
+  {
+    "id": "grain-35mm",
+    "name_en": "35mm Film",
+    "name_ar": "فيلم 35مم",
+    "prompt": "35mm film stock look, rich color, gentle grain"
+  },
+  {
+    "id": "vhs",
+    "name_en": "VHS Camcorder",
+    "name_ar": "كاميرا VHS",
+    "prompt": "VHS camcorder look, tracking lines, faded colors"
+  },
+  {
+    "id": "phone-selfie",
+    "name_en": "Phone Selfie",
+    "name_ar": "سيلفي موبايل",
+    "prompt": "smartphone front camera look, slight wide distortion"
+  },
+  {
+    "id": "cctv",
+    "name_en": "CCTV",
+    "name_ar": "كاميرا مراقبة",
+    "prompt": "CCTV security camera look, timestamp-free, flat contrast"
+  },
+  {
+    "id": "thermal",
+    "name_en": "Thermal Camera",
+    "name_ar": "حراري",
+    "prompt": "thermal imaging palette, heat signatures"
+  },
+  {
+    "id": "night-vision",
+    "name_en": "Night Vision",
+    "name_ar": "رؤية ليلية",
+    "prompt": "green night-vision look with noise"
+  }
+]

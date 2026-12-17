@@ -1,0 +1,122 @@
+[
+  {
+    "id": "joy",
+    "name_en": "Joy",
+    "name_ar": "فرح",
+    "prompt": "genuine joyful expression, bright eyes, relaxed smile"
+  },
+  {
+    "id": "sadness",
+    "name_en": "Sadness",
+    "name_ar": "حزن",
+    "prompt": "quiet sadness, glistening eyes, trembling lip"
+  },
+  {
+    "id": "anger",
+    "name_en": "Anger",
+    "name_ar": "غضب",
+    "prompt": "controlled anger, clenched jaw, intense stare"
+  },
+  {
+    "id": "fear",
+    "name_en": "Fear",
+    "name_ar": "خوف",
+    "prompt": "fear, wide eyes, shallow breathing"
+  },
+  {
+    "id": "surprise",
+    "name_en": "Surprise",
+    "name_ar": "مفاجأة",
+    "prompt": "surprised gasp, raised eyebrows"
+  },
+  {
+    "id": "disgust",
+    "name_en": "Disgust",
+    "name_ar": "اشمئزاز",
+    "prompt": "disgust, wrinkled nose, recoiling"
+  },
+  {
+    "id": "love",
+    "name_en": "Love",
+    "name_ar": "حب",
+    "prompt": "tender loving gaze, soft smile"
+  },
+  {
+    "id": "determination",
+    "name_en": "Determination",
+    "name_ar": "إصرار",
+    "prompt": "determined focus, steady gaze, set jaw"
+  },
+  {
+    "id": "exhaustion",
+    "name_en": "Exhaustion",
+    "name_ar": "إرهاق",
+    "prompt": "deep exhaustion, heavy eyelids, slumped shoulders"
+  },
+  {
+    "id": "confidence",
+    "name_en": "Confidence",
+    "name_ar": "ثقة",
+    "prompt": "quiet confidence, chin up, calm smirk"
+  },
+  {
+    "id": "shame",
+    "name_en": "Shame",
+    "name_ar": "خجل",
+    "prompt": "shame, gaze down, shrinking posture"
+  },
+  {
+    "id": "awe",
+    "name_en": "Awe",
+    "name_ar": "انبهار",
+    "prompt": "awe and wonder, mouth slightly open, eyes wide"
+  },
+  {
+    "id": "nostalgia",
+    "name_en": "Nostalgia",
+    "name_ar": "حنين",
+    "prompt": "nostalgic bittersweet smile, distant gaze"
+  },
+  {
+    "id": "anxiety",
+    "name_en": "Anxiety",
+    "name_ar": "قلق",
+    "prompt": "anxious fidgeting, darting eyes"
+  },
+  {
+    "id": "relief",
+    "name_en": "Relief",
+    "name_ar": "ارتياح",
+    "prompt": "relief washing over, deep exhale, shoulders drop"
+  },
+  {
+    "id": "grief",
+    "name_en": "Grief",
+    "name_ar": "حداد",
+    "prompt": "raw grief, tears streaming, shaking shoulders"
+  },
+  {
+    "id": "mischief",
+    "name_en": "Mischief",
+    "name_ar": "شقاوة",
+    "prompt": "mischievous grin, playful wink"
+  },
+  {
+    "id": "cold-menace",
+    "name_en": "Cold Menace",
+    "name_ar": "تهديد بارد",
+    "prompt": "cold menacing stillness, unblinking stare"
+  },
+  {
+    "id": "euphoria",
+    "name_en": "Euphoria",
+    "name_ar": "نشوة",
+    "prompt": "euphoric laughter, head thrown back"
+  },
+  {
+    "id": "stoic",
+    "name_en": "Stoic",
+    "name_ar": "ثبات",
+    "prompt": "stoic unreadable expression, minimal movement"
+  }
+]

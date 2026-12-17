@@ -1,0 +1,134 @@
+[
+  {
+    "id": "golden-hour",
+    "name_en": "Golden Hour",
+    "name_ar": "الساعة الذهبية",
+    "prompt": "golden hour sunlight, long warm shadows"
+  },
+  {
+    "id": "blue-hour",
+    "name_en": "Blue Hour",
+    "name_ar": "الساعة الزرقا",
+    "prompt": "blue hour twilight, deep blue ambient with warm practicals"
+  },
+  {
+    "id": "harsh-noon",
+    "name_en": "Harsh Noon",
+    "name_ar": "ضهر قاسي",
+    "prompt": "harsh midday sun, hard shadows, high contrast"
+  },
+  {
+    "id": "overcast-soft",
+    "name_en": "Overcast Soft",
+    "name_ar": "غيوم ناعمة",
+    "prompt": "soft overcast daylight, even skin tones"
+  },
+  {
+    "id": "rembrandt",
+    "name_en": "Rembrandt",
+    "name_ar": "ريمبراندت",
+    "prompt": "Rembrandt lighting, triangle of light on cheek, chiaroscuro"
+  },
+  {
+    "id": "split-light",
+    "name_en": "Split Lighting",
+    "name_ar": "إضاءة منقسمة",
+    "prompt": "split lighting, half face in shadow"
+  },
+  {
+    "id": "butterfly",
+    "name_en": "Butterfly Light",
+    "name_ar": "إضاءة فراشة",
+    "prompt": "butterfly beauty lighting, glamorous symmetry"
+  },
+  {
+    "id": "neon-noir",
+    "name_en": "Neon Noir",
+    "name_ar": "نيون نوار",
+    "prompt": "neon signs reflecting on wet skin, magenta and cyan"
+  },
+  {
+    "id": "candlelight",
+    "name_en": "Candlelight",
+    "name_ar": "نور شمع",
+    "prompt": "flickering candlelight, intimate warm pools of light"
+  },
+  {
+    "id": "moonlight",
+    "name_en": "Moonlight",
+    "name_ar": "نور قمر",
+    "prompt": "cool moonlight, silver-blue tones, deep shadows"
+  },
+  {
+    "id": "window-light",
+    "name_en": "Window Light",
+    "name_ar": "نور شباك",
+    "prompt": "soft window light with visible light falloff"
+  },
+  {
+    "id": "blinds-shadows",
+    "name_en": "Blinds Shadows",
+    "name_ar": "ظلال ستاير",
+    "prompt": "venetian blind shadow stripes across the scene"
+  },
+  {
+    "id": "practical-lamps",
+    "name_en": "Practical Lamps",
+    "name_ar": "لمبات عملية",
+    "prompt": "motivated practical lamps in frame, cozy interior"
+  },
+  {
+    "id": "strobe-club",
+    "name_en": "Club Strobe",
+    "name_ar": "ستروب نادي",
+    "prompt": "club strobe flashes freezing motion"
+  },
+  {
+    "id": "underwater-caustics",
+    "name_en": "Water Caustics",
+    "name_ar": "انعكاسات مية",
+    "prompt": "underwater caustic light patterns dancing on skin"
+  },
+  {
+    "id": "fog-backlight",
+    "name_en": "Fog Backlight",
+    "name_ar": "ضباب خلفي",
+    "prompt": "strong backlight through fog, silhouettes and halos"
+  },
+  {
+    "id": "silhouette-sunset",
+    "name_en": "Sunset Silhouette",
+    "name_ar": "سيلويت غروب",
+    "prompt": "subject silhouetted against a burning sunset"
+  },
+  {
+    "id": "fluorescent-office",
+    "name_en": "Fluorescent Office",
+    "name_ar": "نيون مكتب",
+    "prompt": "cold fluorescent office light, sterile mood"
+  },
+  {
+    "id": "firelight",
+    "name_en": "Firelight",
+    "name_ar": "نور نار",
+    "prompt": "firelight flicker, orange glow on faces"
+  },
+  {
+    "id": "lightning-flash",
+    "name_en": "Lightning Flash",
+    "name_ar": "برق",
+    "prompt": "lightning flashes illuminating a storm scene"
+  },
+  {
+    "id": "spotlight-stage",
+    "name_en": "Stage Spotlight",
+    "name_ar": "سبوت مسرح",
+    "prompt": "single stage spotlight in darkness, theatrical"
+  },
+  {
+    "id": "led-rgb",
+    "name_en": "RGB LED Room",
+    "name_ar": "إضاءة RGB",
+    "prompt": "RGB LED ambient glow, streamer room aesthetic"
+  }
+]

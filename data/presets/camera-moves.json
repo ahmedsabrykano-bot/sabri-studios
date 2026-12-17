@@ -1,0 +1,514 @@
+[
+  {
+    "id": "static-lockoff",
+    "name_en": "Static Lock-Off",
+    "name_ar": "ثبات كامل",
+    "prompt": "locked-off static camera, no movement, subject moves within frame",
+    "category": "static",
+    "intensity": 1
+  },
+  {
+    "id": "slow-push-in",
+    "name_en": "Slow Push In",
+    "name_ar": "اقتراب بطيء",
+    "prompt": "camera slowly pushes in toward the subject, building intimacy",
+    "category": "dolly",
+    "intensity": 2
+  },
+  {
+    "id": "fast-push-in",
+    "name_en": "Fast Push In",
+    "name_ar": "اقتراب سريع",
+    "prompt": "camera pushes in quickly toward the subject's face, rising tension",
+    "category": "dolly",
+    "intensity": 4
+  },
+  {
+    "id": "slow-pull-back",
+    "name_en": "Slow Pull Back",
+    "name_ar": "ابتعاد بطيء",
+    "prompt": "camera slowly pulls back revealing more of the environment",
+    "category": "dolly",
+    "intensity": 2
+  },
+  {
+    "id": "dolly-zoom",
+    "name_en": "Dolly Zoom",
+    "name_ar": "زوم دوللي",
+    "prompt": "dolly zoom effect, background warps while subject stays same size, vertigo feeling",
+    "category": "dolly",
+    "intensity": 5
+  },
+  {
+    "id": "tracking-left",
+    "name_en": "Tracking Left",
+    "name_ar": "تتبع لليسار",
+    "prompt": "camera tracks smoothly to the left alongside the subject",
+    "category": "tracking",
+    "intensity": 2
+  },
+  {
+    "id": "tracking-right",
+    "name_en": "Tracking Right",
+    "name_ar": "تتبع لليمين",
+    "prompt": "camera tracks smoothly to the right alongside the subject",
+    "category": "tracking",
+    "intensity": 2
+  },
+  {
+    "id": "follow-behind",
+    "name_en": "Follow Behind",
+    "name_ar": "متابعة من الخلف",
+    "prompt": "camera follows behind the subject at shoulder height",
+    "category": "tracking",
+    "intensity": 3
+  },
+  {
+    "id": "lead-front",
+    "name_en": "Lead From Front",
+    "name_ar": "قيادة من الأمام",
+    "prompt": "camera moves backward in front of the subject, keeping face in frame",
+    "category": "tracking",
+    "intensity": 3
+  },
+  {
+    "id": "orbit-90",
+    "name_en": "Orbit 90",
+    "name_ar": "دوران ربع دايرة",
+    "prompt": "camera orbits 90 degrees around the subject in a smooth arc",
+    "category": "orbit",
+    "intensity": 3
+  },
+  {
+    "id": "orbit-180",
+    "name_en": "Orbit 180",
+    "name_ar": "دوران نص دايرة",
+    "prompt": "camera orbits 180 degrees around the subject",
+    "category": "orbit",
+    "intensity": 4
+  },
+  {
+    "id": "orbit-360",
+    "name_en": "Full Orbit",
+    "name_ar": "دوران كامل",
+    "prompt": "camera completes a full 360 degree orbit around the subject",
+    "category": "orbit",
+    "intensity": 5
+  },
+  {
+    "id": "crane-up",
+    "name_en": "Crane Up",
+    "name_ar": "رافعة لفوق",
+    "prompt": "camera cranes upward revealing the scene from above",
+    "category": "crane",
+    "intensity": 3
+  },
+  {
+    "id": "crane-down",
+    "name_en": "Crane Down",
+    "name_ar": "رافعة لتحت",
+    "prompt": "camera cranes down from high angle to eye level",
+    "category": "crane",
+    "intensity": 3
+  },
+  {
+    "id": "aerial-rise",
+    "name_en": "Aerial Rise",
+    "name_ar": "صعود جوي",
+    "prompt": "aerial camera rises high above, subject becomes small in vast landscape",
+    "category": "aerial",
+    "intensity": 4
+  },
+  {
+    "id": "aerial-dive",
+    "name_en": "Aerial Dive",
+    "name_ar": "غطس جوي",
+    "prompt": "aerial camera dives down toward the subject",
+    "category": "aerial",
+    "intensity": 5
+  },
+  {
+    "id": "drone-flyover",
+    "name_en": "Drone Flyover",
+    "name_ar": "تحليق فوق المشهد",
+    "prompt": "drone flies over the scene in a smooth forward pass",
+    "category": "aerial",
+    "intensity": 3
+  },
+  {
+    "id": "fpv-dive",
+    "name_en": "FPV Dive",
+    "name_ar": "غطس منظور أول",
+    "prompt": "FPV drone dives and weaves through the space at high speed",
+    "category": "aerial",
+    "intensity": 5
+  },
+  {
+    "id": "handheld-shake",
+    "name_en": "Handheld Shake",
+    "name_ar": "اهتزاز يدوي",
+    "prompt": "handheld camera with natural shake, documentary urgency",
+    "category": "handheld",
+    "intensity": 3
+  },
+  {
+    "id": "handheld-subtle",
+    "name_en": "Subtle Handheld",
+    "name_ar": "اهتزاز خفيف",
+    "prompt": "subtle handheld breathing movement, intimate realism",
+    "category": "handheld",
+    "intensity": 1
+  },
+  {
+    "id": "whip-pan-left",
+    "name_en": "Whip Pan Left",
+    "name_ar": "مسح خاطف يسار",
+    "prompt": "whip pan to the left with motion blur streaks",
+    "category": "pan",
+    "intensity": 5
+  },
+  {
+    "id": "whip-pan-right",
+    "name_en": "Whip Pan Right",
+    "name_ar": "مسح خاطف يمين",
+    "prompt": "whip pan to the right with motion blur streaks",
+    "category": "pan",
+    "intensity": 5
+  },
+  {
+    "id": "slow-pan-left",
+    "name_en": "Slow Pan Left",
+    "name_ar": "مسح بطيء يسار",
+    "prompt": "camera pans slowly to the left scanning the scene",
+    "category": "pan",
+    "intensity": 1
+  },
+  {
+    "id": "slow-pan-right",
+    "name_en": "Slow Pan Right",
+    "name_ar": "مسح بطيء يمين",
+    "prompt": "camera pans slowly to the right scanning the scene",
+    "category": "pan",
+    "intensity": 1
+  },
+  {
+    "id": "tilt-up-reveal",
+    "name_en": "Tilt Up Reveal",
+    "name_ar": "كشف لأعلى",
+    "prompt": "camera tilts up slowly revealing subject from feet to face",
+    "category": "tilt",
+    "intensity": 2
+  },
+  {
+    "id": "tilt-down",
+    "name_en": "Tilt Down",
+    "name_ar": "ميل لتحت",
+    "prompt": "camera tilts down from sky to subject",
+    "category": "tilt",
+    "intensity": 2
+  },
+  {
+    "id": "dutch-angle-roll",
+    "name_en": "Dutch Roll",
+    "name_ar": "ميل هولندي",
+    "prompt": "camera rolls into a dutch angle, unease and instability",
+    "category": "roll",
+    "intensity": 4
+  },
+  {
+    "id": "barrel-roll",
+    "name_en": "Barrel Roll",
+    "name_ar": "لفة كاملة",
+    "prompt": "camera barrel-rolls 360 degrees while moving forward",
+    "category": "roll",
+    "intensity": 5
+  },
+  {
+    "id": "zoom-in-slow",
+    "name_en": "Slow Zoom In",
+    "name_ar": "زوم بطيء للداخل",
+    "prompt": "slow optical zoom in on the subject",
+    "category": "zoom",
+    "intensity": 2
+  },
+  {
+    "id": "zoom-out-slow",
+    "name_en": "Slow Zoom Out",
+    "name_ar": "زوم بطيء للخارج",
+    "prompt": "slow optical zoom out widening the frame",
+    "category": "zoom",
+    "intensity": 2
+  },
+  {
+    "id": "crash-zoom",
+    "name_en": "Crash Zoom",
+    "name_ar": "زوم مفاجئ",
+    "prompt": "sudden crash zoom onto the subject's face",
+    "category": "zoom",
+    "intensity": 5
+  },
+  {
+    "id": "rack-focus",
+    "name_en": "Rack Focus",
+    "name_ar": "نقل التركيز",
+    "prompt": "rack focus shifts from foreground object to subject",
+    "category": "focus",
+    "intensity": 2
+  },
+  {
+    "id": "focus-pull-face",
+    "name_en": "Focus Pull to Face",
+    "name_ar": "تركيز على الوش",
+    "prompt": "focus pulls from blurred background to sharp face",
+    "category": "focus",
+    "intensity": 2
+  },
+  {
+    "id": "over-shoulder",
+    "name_en": "Over The Shoulder",
+    "name_ar": "من فوق الكتف",
+    "prompt": "over-the-shoulder shot, foreground shoulder blurred",
+    "category": "framing",
+    "intensity": 1
+  },
+  {
+    "id": "pov-walk",
+    "name_en": "POV Walk",
+    "name_ar": "مشي منظور أول",
+    "prompt": "first-person POV walking forward, hands occasionally visible",
+    "category": "pov",
+    "intensity": 3
+  },
+  {
+    "id": "pov-look-around",
+    "name_en": "POV Look Around",
+    "name_ar": "نظر حولك",
+    "prompt": "first-person POV looking around the room curiously",
+    "category": "pov",
+    "intensity": 2
+  },
+  {
+    "id": "low-angle-hero",
+    "name_en": "Low Angle Hero",
+    "name_ar": "زاوية بطولية من تحت",
+    "prompt": "low angle looking up, subject powerful and monumental",
+    "category": "framing",
+    "intensity": 3
+  },
+  {
+    "id": "high-angle-vulnerable",
+    "name_en": "High Angle",
+    "name_ar": "زاوية من فوق",
+    "prompt": "high angle looking down, subject small and vulnerable",
+    "category": "framing",
+    "intensity": 3
+  },
+  {
+    "id": "top-down",
+    "name_en": "Top Down",
+    "name_ar": "من فوق خالص",
+    "prompt": "directly overhead top-down shot",
+    "category": "framing",
+    "intensity": 3
+  },
+  {
+    "id": "worms-eye",
+    "name_en": "Worm's Eye",
+    "name_ar": "عين الدودة",
+    "prompt": "worm's eye view from ground level looking up",
+    "category": "framing",
+    "intensity": 4
+  },
+  {
+    "id": "through-window",
+    "name_en": "Through Window",
+    "name_ar": "من ورا الشباك",
+    "prompt": "shot through a window with reflections and frame edges",
+    "category": "framing",
+    "intensity": 2
+  },
+  {
+    "id": "through-doorway",
+    "name_en": "Through Doorway",
+    "name_ar": "من ورا الباب",
+    "prompt": "shot framed through a doorway, voyeuristic distance",
+    "category": "framing",
+    "intensity": 2
+  },
+  {
+    "id": "mirror-shot",
+    "name_en": "Mirror Shot",
+    "name_ar": "لقطة مراية",
+    "prompt": "subject seen in a mirror reflection, camera hidden",
+    "category": "framing",
+    "intensity": 2
+  },
+  {
+    "id": "slider-parallax",
+    "name_en": "Slider Parallax",
+    "name_ar": "انزلاق بارالاكس",
+    "prompt": "lateral slider move with strong foreground parallax",
+    "category": "slider",
+    "intensity": 2
+  },
+  {
+    "id": "gimbal-glide",
+    "name_en": "Gimbal Glide",
+    "name_ar": "انسياب جيمبال",
+    "prompt": "buttery gimbal glide forward through the space",
+    "category": "gimbal",
+    "intensity": 2
+  },
+  {
+    "id": "steadicam-chase",
+    "name_en": "Steadicam Chase",
+    "name_ar": "مطاردة ستيديكام",
+    "prompt": "steadicam chase following running subject through obstacles",
+    "category": "tracking",
+    "intensity": 5
+  },
+  {
+    "id": "car-tracking",
+    "name_en": "Car Tracking",
+    "name_ar": "تتبع عربية",
+    "prompt": "camera tracks alongside a moving car at matching speed",
+    "category": "tracking",
+    "intensity": 4
+  },
+  {
+    "id": "wheel-closeup-track",
+    "name_en": "Wheel Track",
+    "name_ar": "تتبع العجلة",
+    "prompt": "low tracking close-up of spinning wheel on road",
+    "category": "tracking",
+    "intensity": 3
+  },
+  {
+    "id": "underwater-drift",
+    "name_en": "Underwater Drift",
+    "name_ar": "انجراف تحت المية",
+    "prompt": "camera drifts slowly underwater with floating particles",
+    "category": "special",
+    "intensity": 2
+  },
+  {
+    "id": "bullet-time",
+    "name_en": "Bullet Time",
+    "name_ar": "وقت الرصاصة",
+    "prompt": "time freezes while camera arcs around suspended action",
+    "category": "special",
+    "intensity": 5
+  },
+  {
+    "id": "time-lapse-static",
+    "name_en": "Time-Lapse",
+    "name_ar": "تايم لابس",
+    "prompt": "time-lapse, clouds and crowds streak past static subject",
+    "category": "special",
+    "intensity": 3
+  },
+  {
+    "id": "hyperlapse-walk",
+    "name_en": "Hyperlapse Walk",
+    "name_ar": "هايبر لابس",
+    "prompt": "hyperlapse moving forward, world speeds around subject",
+    "category": "special",
+    "intensity": 4
+  },
+  {
+    "id": "snorricam",
+    "name_en": "Snorricam",
+    "name_ar": "كاميرا على الجسم",
+    "prompt": "camera rigged to subject's body, face fixed while background moves",
+    "category": "special",
+    "intensity": 4
+  },
+  {
+    "id": "dolly-in-arc",
+    "name_en": "Arc Push In",
+    "name_ar": "اقتراب قوسي",
+    "prompt": "camera arcs and pushes in simultaneously toward subject",
+    "category": "dolly",
+    "intensity": 3
+  },
+  {
+    "id": "pull-back-reveal",
+    "name_en": "Pull Back Reveal",
+    "name_ar": "ابتعاد كاشف",
+    "prompt": "pull back through a doorway revealing the full room",
+    "category": "dolly",
+    "intensity": 3
+  },
+  {
+    "id": "push-through-crowd",
+    "name_en": "Push Through Crowd",
+    "name_ar": "اختراق الزحمة",
+    "prompt": "camera pushes through a crowd toward the subject",
+    "category": "tracking",
+    "intensity": 4
+  },
+  {
+    "id": "rise-from-water",
+    "name_en": "Rise From Water",
+    "name_ar": "طلوع من المية",
+    "prompt": "camera rises out of water surface into the scene",
+    "category": "special",
+    "intensity": 4
+  },
+  {
+    "id": "fall-from-sky",
+    "name_en": "Fall From Sky",
+    "name_ar": "سقوط من السما",
+    "prompt": "camera falls from sky toward ground, subject below",
+    "category": "aerial",
+    "intensity": 5
+  },
+  {
+    "id": "spiral-in",
+    "name_en": "Spiral In",
+    "name_ar": "حلزوني للداخل",
+    "prompt": "camera spirals inward and downward toward subject",
+    "category": "orbit",
+    "intensity": 4
+  },
+  {
+    "id": "spiral-out",
+    "name_en": "Spiral Out",
+    "name_ar": "حلزوني للخارج",
+    "prompt": "camera spirals outward and upward away from subject",
+    "category": "orbit",
+    "intensity": 4
+  },
+  {
+    "id": "jib-swing",
+    "name_en": "Jib Swing",
+    "name_ar": "أرجوحة رافعة",
+    "prompt": "jib arm swings in a wide arc over the scene",
+    "category": "crane",
+    "intensity": 4
+  },
+  {
+    "id": "elevator-rise",
+    "name_en": "Elevator Rise",
+    "name_ar": "طلوع أسانسير",
+    "prompt": "camera rises vertically like an elevator past floors",
+    "category": "crane",
+    "intensity": 3
+  },
+  {
+    "id": "stairs-descend",
+    "name_en": "Descend Stairs",
+    "name_ar": "نزول سلم",
+    "prompt": "camera descends stairs following subject downward",
+    "category": "tracking",
+    "intensity": 3
+  },
+  {
+    "id": "run-and-gun",
+    "name_en": "Run And Gun",
+    "name_ar": "جري وتصوير",
+    "prompt": "energetic run-and-gun handheld following fast action",
+    "category": "handheld",
+    "intensity": 5
+  }
+]

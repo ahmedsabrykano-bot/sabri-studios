@@ -1,0 +1,282 @@
+[
+  {
+    "id": "explosion-behind",
+    "name_en": "Explosion Behind",
+    "name_ar": "انفجار وراه",
+    "prompt": "massive explosion erupts behind the subject who walks away calmly",
+    "category": "action",
+    "intensity": 5
+  },
+  {
+    "id": "slowmo-debris",
+    "name_en": "Slow-Mo Debris",
+    "name_ar": "حطام بطيء",
+    "prompt": "debris flies in extreme slow motion around subject",
+    "category": "action",
+    "intensity": 4
+  },
+  {
+    "id": "face-morph",
+    "name_en": "Face Morph",
+    "name_ar": "تحول وش",
+    "prompt": "face smoothly morphs into a different person",
+    "category": "transform",
+    "intensity": 4
+  },
+  {
+    "id": "age-transform",
+    "name_en": "Age Transform",
+    "name_ar": "تحول عمر",
+    "prompt": "subject ages decades in seconds, hair greying",
+    "category": "transform",
+    "intensity": 4
+  },
+  {
+    "id": "outfit-swap",
+    "name_en": "Outfit Swap",
+    "name_ar": "تبديل لبس",
+    "prompt": "outfit instantly swaps with a snap, seamless transition",
+    "category": "transform",
+    "intensity": 3
+  },
+  {
+    "id": "hair-color-change",
+    "name_en": "Hair Color Change",
+    "name_ar": "تغيير لون شعر",
+    "prompt": "hair color flows and changes like liquid dye",
+    "category": "transform",
+    "intensity": 3
+  },
+  {
+    "id": "turn-to-stone",
+    "name_en": "Turn To Stone",
+    "name_ar": "تحول لحجر",
+    "prompt": "skin gradually turns to cracked stone statue",
+    "category": "transform",
+    "intensity": 4
+  },
+  {
+    "id": "dissolve-particles",
+    "name_en": "Particle Dissolve",
+    "name_ar": "تفكك لجسيمات",
+    "prompt": "body dissolves into glowing particles carried by wind",
+    "category": "transform",
+    "intensity": 4
+  },
+  {
+    "id": "fire-hands",
+    "name_en": "Fire Hands",
+    "name_ar": "إيد نار",
+    "prompt": "flames ignite from the subject's hands, controlled power",
+    "category": "power",
+    "intensity": 4
+  },
+  {
+    "id": "lightning-hands",
+    "name_en": "Lightning Hands",
+    "name_ar": "إيد برق",
+    "prompt": "electric arcs crackle between fingers",
+    "category": "power",
+    "intensity": 4
+  },
+  {
+    "id": "levitation",
+    "name_en": "Levitation",
+    "name_ar": "طيران ثابت",
+    "prompt": "subject levitates slowly above the ground, clothes floating",
+    "category": "power",
+    "intensity": 3
+  },
+  {
+    "id": "telekinesis",
+    "name_en": "Telekinesis",
+    "name_ar": "تحريك عن بعد",
+    "prompt": "objects float and orbit around subject telekinetically",
+    "category": "power",
+    "intensity": 4
+  },
+  {
+    "id": "clone-army",
+    "name_en": "Clone Army",
+    "name_ar": "جيش نسخ",
+    "prompt": "subject multiplies into an army of identical clones",
+    "category": "viral",
+    "intensity": 5
+  },
+  {
+    "id": "giant-person",
+    "name_en": "Giant Person",
+    "name_ar": "عملاق",
+    "prompt": "subject grows to giant size towering over the city",
+    "category": "viral",
+    "intensity": 5
+  },
+  {
+    "id": "tiny-person",
+    "name_en": "Tiny Person",
+    "name_ar": "قزم صغير",
+    "prompt": "subject shrinks to tiny size on a tabletop world",
+    "category": "viral",
+    "intensity": 4
+  },
+  {
+    "id": "gravity-flip",
+    "name_en": "Gravity Flip",
+    "name_ar": "قلب الجاذبية",
+    "prompt": "gravity flips, room rotates, subject walks on ceiling",
+    "category": "viral",
+    "intensity": 5
+  },
+  {
+    "id": "time-freeze-rain",
+    "name_en": "Frozen Rain",
+    "name_ar": "مطر متجمد",
+    "prompt": "rain freezes mid-air, droplets hang suspended",
+    "category": "viral",
+    "intensity": 4
+  },
+  {
+    "id": "portal-door",
+    "name_en": "Portal Door",
+    "name_ar": "باب بوابة",
+    "prompt": "glowing portal opens in a wall revealing another world",
+    "category": "fantasy",
+    "intensity": 4
+  },
+  {
+    "id": "mirror-world",
+    "name_en": "Mirror World",
+    "name_ar": "عالم المراية",
+    "prompt": "subject steps through a mirror into a mirrored world",
+    "category": "fantasy",
+    "intensity": 4
+  },
+  {
+    "id": "ghost-double",
+    "name_en": "Ghost Double",
+    "name_ar": "شبح مزدوج",
+    "prompt": "translucent ghost version separates from the body",
+    "category": "fantasy",
+    "intensity": 3
+  },
+  {
+    "id": "animal-transform",
+    "name_en": "Animal Transform",
+    "name_ar": "تحول لحيوان",
+    "prompt": "subject transforms into an animal mid-stride",
+    "category": "transform",
+    "intensity": 5
+  },
+  {
+    "id": "super-speed",
+    "name_en": "Super Speed",
+    "name_ar": "سرعة خارقة",
+    "prompt": "subject moves at super speed leaving motion trails",
+    "category": "action",
+    "intensity": 5
+  },
+  {
+    "id": "wall-run",
+    "name_en": "Wall Run",
+    "name_ar": "جري على الحيطة",
+    "prompt": "subject runs along a vertical wall defying gravity",
+    "category": "action",
+    "intensity": 5
+  },
+  {
+    "id": "car-transform",
+    "name_en": "Car Transform",
+    "name_ar": "تحول عربية",
+    "prompt": "car transforms and reconfigures its body panels",
+    "category": "action",
+    "intensity": 5
+  },
+  {
+    "id": "building-collapse",
+    "name_en": "Building Collapse",
+    "name_ar": "انهيار مبنى",
+    "prompt": "building collapses in background with dust clouds",
+    "category": "action",
+    "intensity": 5
+  },
+  {
+    "id": "flood-wave",
+    "name_en": "Flood Wave",
+    "name_ar": "موجة فيضان",
+    "prompt": "giant wave floods the street toward camera",
+    "category": "disaster",
+    "intensity": 5
+  },
+  {
+    "id": "snow-storm-instant",
+    "name_en": "Instant Snow",
+    "name_ar": "تلج مفاجئ",
+    "prompt": "snowstorm erupts instantly around subject in summer",
+    "category": "weather",
+    "intensity": 4
+  },
+  {
+    "id": "day-to-night",
+    "name_en": "Day To Night",
+    "name_ar": "نهار لليل",
+    "prompt": "day transforms to night in one continuous shot",
+    "category": "weather",
+    "intensity": 3
+  },
+  {
+    "id": "season-change",
+    "name_en": "Season Change",
+    "name_ar": "تبديل فصل",
+    "prompt": "seasons cycle rapidly around a static subject",
+    "category": "weather",
+    "intensity": 3
+  },
+  {
+    "id": "money-rain",
+    "name_en": "Money Rain",
+    "name_ar": "مطر فلوس",
+    "prompt": "banknotes rain down around the celebrating subject",
+    "category": "viral",
+    "intensity": 3
+  },
+  {
+    "id": "confetti-burst",
+    "name_en": "Confetti Burst",
+    "name_ar": "انفجار قصاصات",
+    "prompt": "confetti bursts and fills the frame in celebration",
+    "category": "viral",
+    "intensity": 2
+  },
+  {
+    "id": "hologram-ui",
+    "name_en": "Hologram UI",
+    "name_ar": "هولوجرام",
+    "prompt": "holographic interface panels float around subject's hands",
+    "category": "scifi",
+    "intensity": 3
+  },
+  {
+    "id": "robot-skin",
+    "name_en": "Robot Reveal",
+    "name_ar": "كشف روبوت",
+    "prompt": "skin panels open revealing robotic machinery beneath",
+    "category": "scifi",
+    "intensity": 5
+  },
+  {
+    "id": "pixel-glitch",
+    "name_en": "Pixel Glitch",
+    "name_ar": "جليتش",
+    "prompt": "digital glitch tears the image into pixel blocks",
+    "category": "scifi",
+    "intensity": 3
+  },
+  {
+    "id": "ink-in-water",
+    "name_en": "Ink In Water",
+    "name_ar": "حبر في مية",
+    "prompt": "colored ink clouds bloom in water around subject",
+    "category": "art",
+    "intensity": 2
+  }
+]
